@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Checklist | Snow Day at Home</title>
+  <meta name="description" content="A simple snow day checklist: prep, activities, and reset." />
+  <link rel="canonical" href="./checklist.html" />
+
+  <meta property="og:title" content="Checklist | Snow Day at Home" />
+  <meta property="og:description" content="A simple snow day checklist: prep, activities, and reset." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="./checklist.html" />
+  <meta property="og:image" content="https://placeholder.co/1200x630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Checklist | Snow Day at Home" />
+  <meta name="twitter:description" content="A simple snow day checklist: prep, activities, and reset." />
+  <meta name="twitter:image" content="https://placeholder.co/1200x630" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+
+<body data-page="checklist">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Snow Day at Home</h1>
+          <p>Cozy plans, simple ideas.</p>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <div class="nav-links">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="checklist.html" data-nav="checklist">Checklist</a>
+          <a href="about.html" data-nav="about">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="title">
+      <h2 id="title">Snow day checklist</h2>
+      <p>
+        Placeholder checklist to validate layout and styling (issue #2). Next issues will add printable formatting,
+        saving state, and richer content.
+      </p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+        <button class="button accent" type="button" onclick="window.print()">Print</button>
+        <a class="button" href="index.html">Back to home</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Checklist sections">
+      <article class="card">
+        <h3>Prep</h3>
+        <ul>
+          <li><label><input type="checkbox" /> Check forecast + school updates</label></li>
+          <li><label><input type="checkbox" /> Hot drinks + easy lunch plan</label></li>
+          <li><label><input type="checkbox" /> Charge devices / find flashlights</label></li>
+          <li><label><input type="checkbox" /> Lay out warm gear</label></li>
+        </ul>
+        <p class="small">Tip: keep it minimal — aim for “ready enough.”</p>
+      </article>
+
+      <article class="card">
+        <h3>Activities</h3>
+        <ul>
+          <li><label><input type="checkbox" /> One “anchor” activity (bake / fort / craft)</label></li>
+          <li><label><input type="checkbox" /> Outdoor play (short + warm-up after)</label></li>
+          <li><label><input type="checkbox" /> Movie or read-aloud</label></li>
+          <li><label><input type="checkbox" /> Free play / quiet time</label></li>
+        </ul>
+        <p class="small">Future: activity generator + filters by age.</p>
+      </article>
+
+      <article class="card">
+        <h3>Reset</h3>
+        <ul>
+          <li><label><input type="checkbox" /> Dry gloves / boots</label></li>
+          <li><label><input type="checkbox" /> Quick tidy: one surface + trash</label></li>
+          <li><label><input type="checkbox" /> Note the best activity for next time</label></li>
+        </ul>
+        <p class="small">Future: save favorites to localStorage.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <p>Want to help? See <a href="about.html">About</a> for the project intent.</p>
+    </footer>
+  </main>
+</body>
+</html>

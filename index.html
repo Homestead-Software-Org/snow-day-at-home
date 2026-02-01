@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Snow Day at Home</title>
+  <meta name="description" content="Simple ideas and a checklist to plan a cozy, fun snow day at home." />
+  <link rel="canonical" href="./" />
+
+  <meta property="og:title" content="Snow Day at Home" />
+  <meta property="og:description" content="Simple ideas and a checklist to plan a cozy, fun snow day at home." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="./" />
+  <meta property="og:image" content="https://placeholder.co/1200x630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Snow Day at Home" />
+  <meta name="twitter:description" content="Simple ideas and a checklist to plan a cozy, fun snow day at home." />
+  <meta name="twitter:image" content="https://placeholder.co/1200x630" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Snow Day at Home</h1>
+          <p>Cozy plans, simple ideas.</p>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <div class="nav-links">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="checklist.html" data-nav="checklist">Checklist</a>
+          <a href="about.html" data-nav="about">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">Plan a snow day you’ll actually enjoy</h2>
+      <p>
+        This is an initial scaffold (issue #2). Next issues will add real activities, printable checklists,
+        and better accessibility for modals and interactive elements.
+      </p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+        <a class="button primary" href="checklist.html">Open the checklist</a>
+        <button class="button" type="button" data-modal-open="quick-tip">Quick tip</button>
+      </div>
+      <p class="small" style="margin-top:0.75rem;">Tip: Start with food + warmth, then add one “big” activity and a few easy wins.</p>
+    </section>
+
+    <section class="grid" aria-label="Highlights">
+      <article class="card">
+        <h3>Before the snow day</h3>
+        <p>Gather the basics: cocoa, snacks, batteries, board games, and a backup plan if power drops.</p>
+      </article>
+      <article class="card">
+        <h3>During the snow day</h3>
+        <p>Mix calm + active: a craft, a movie, a short outdoor play session, then something warm to eat.</p>
+      </article>
+      <article class="card">
+        <h3>After the snow day</h3>
+        <p>Reset quickly: dry gear, tidy one surface, and save the best ideas for next time.</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Built by Homestead Software Org. Scaffold only — content and features coming soon.
+      </p>
+    </footer>
+  </main>
+
+  <!-- Minimal modal scaffold; accessibility improvements tracked in issue #5 -->
+  <section class="modal" id="quick-tip" hidden>
+    <div class="modal-backdrop" data-modal-backdrop>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="quick-tip-title">
+        <h2 id="quick-tip-title" style="margin-top:0;">Quick tip</h2>
+        <p style="margin:0; color: var(--muted);">
+          Pick one special “anchor” activity (bake cookies, build a blanket fort, or a scavenger hunt),
+          then keep everything else simple.
+        </p>
+        <div class="modal-actions">
+          <button class="button" type="button" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
